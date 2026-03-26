@@ -172,9 +172,6 @@ Quote automation covers the process of generating a structured, customer-facing 
 ### Resources
 
 - [Mercura CPQ](https://mercura.io) - Example of a CPQ platform covering product configuration, pricing, and automated quote generation in a manufacturing context.
-- [PandaDoc](https://www.pandadoc.com) - Document automation platform supporting proposals, quotes, and contracts with e-signature.
-- [Proposify](https://www.proposify.com) - Proposal and quote software with template management, tracking, and e-signature.
-- [QuoteWerks](https://www.quotewerks.com) - Quote and proposal tool with CRM and distributor pricing integrations.
 
 ---
 
